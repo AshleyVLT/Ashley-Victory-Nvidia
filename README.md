@@ -16,6 +16,10 @@ Upstream builds are primarily tuned for desktop workstations with 32–64 GB of 
 **VIctory-NVIDIA-Lite** focuses on fixing those architectural bottlenecks directly in Rust so native 1080p rendering stays clean, responsive, and stable within 8 GB VRAM / 16 GB RAM budgets.
 
 ---
+## QUALITY YOU SHOULD EXPECT FOR NOW
+
+Gta VI if it was on XBOX ONE X
+Stable 30fps but not a real beautiful game
 
 ## Progress & Optimizations Implemented
 
