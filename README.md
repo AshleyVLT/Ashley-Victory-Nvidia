@@ -1,4 +1,4 @@
-# VIctory-NVIDIA-Lite
+# Ashley Victory
 
 A performance and memory-optimization fork of **VIctory-NVIDIA**, engineered to run the latest flagship Xbox Series X|S titles cleanly at **native 1080p** on mainstream **8 GB VRAM / 16 GB RAM** NVIDIA Windows PCs and laptops.
 
@@ -73,10 +73,15 @@ The compiled executable is placed at `target\release\victory.exe`.
 ### Running
 Place `victory.exe` alongside your own dump's `game_scarlett_master.exe` (or pass its path directly):
 ```powershell
-.\target\release\victory.exe run "path\to\game_scarlett_master.exe" --console series-s --execute
+.\target\release\victory.exe play --series-s --res 1080to1440 --dlss performance --framegen 2 "path\to\game_scarlett_master.exe"
 ```
 - **F1** — In-game settings overlay
 - **F3** — Live performance, draw-call, and memory stats overlay
+
+### Ashley Victory additions
+- Includes the upstream scalar `s_bitcmp` lowering from PR #117.
+- Adds the final, conservative version of PR #109: cube-image descriptor data can expose its size and type to shaders, while the guest cube depth field remains unavailable because its encoding is unconfirmed.
+- `Play-VIctory.cmd` now uses `victory play` rather than the lower-level `run` command. It initializes the settings overlay and enables DLSS Performance with Frame Generation x2 by default when NVIDIA Streamline is installed. Choices saved through F1 take precedence.
 
 ---
 
